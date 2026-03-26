@@ -4,6 +4,8 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        Document document = new Document("1984", true);
+        document.Afficher();
+        Console.WriteLine(document.ToString());
     }
 }
