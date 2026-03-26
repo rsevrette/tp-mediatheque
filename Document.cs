@@ -32,7 +32,7 @@ class Document
     {
         Console.WriteLine($"id:  {id} | Document: {GetTitre()} | disponible: {GetDisponible()}");
     }
-    public string ToString()
+    public virtual string ToString()
     {
         return $"id: {id}, titre: {titre}, disponible: {disponible}";
     }
